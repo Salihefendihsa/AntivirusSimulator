@@ -1,0 +1,86 @@
+{
+  "Version": "1.0.0",
+  "LastUpdate": "2026-01-04T22:00:00",
+  "Signatures": [
+    {
+      "Id": "SIG001",
+      "Name": "EICAR-Test-File",
+      "Pattern": "X5O!P%@AP[4\\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*",
+      "Description": "EICAR standart antivirüs test dosyası. Bu imza ZARARSIZDIR ve sadece antivirüs yazılımlarını test etmek için kullanılır.",
+      "ThreatLevel": 1,
+      "Category": "Test",
+      "DateAdded": "2026-01-01T00:00:00",
+      "IsActive": true
+    },
+    {
+      "Id": "SIG002",
+      "Name": "MALWARE_TEST_STRING",
+      "Pattern": "MALWARE_TEST",
+      "Description": "Eğitim amaçlı test imzası. Gerçek tehdit içermez.",
+      "ThreatLevel": 5,
+      "Category": "Test",
+      "DateAdded": "2026-01-01T00:00:00",
+      "IsActive": true
+    },
+    {
+      "Id": "SIG003",
+      "Name": "TROJAN_SIMULATOR",
+      "Pattern": "TROJAN_SIM_PAYLOAD",
+      "Description": "Simüle edilmiş Trojan imzası. Eğitim amaçlıdır.",
+      "ThreatLevel": 8,
+      "Category": "Trojan",
+      "DateAdded": "2026-01-01T00:00:00",
+      "IsActive": true
+    },
+    {
+      "Id": "SIG004",
+      "Name": "VIRUS_EDUCATION_SAMPLE",
+      "Pattern": "VIRUS_EDUCATION_SAMPLE",
+      "Description": "Eğitim amaçlı virüs imzası örneği.",
+      "ThreatLevel": 6,
+      "Category": "Virus",
+      "DateAdded": "2026-01-01T00:00:00",
+      "IsActive": true
+    },
+    {
+      "Id": "SIG005",
+      "Name": "WORM_TEST_SPREAD",
+      "Pattern": "WORM_TEST_SPREAD",
+      "Description": "Simüle edilmiş solucan imzası.",
+      "ThreatLevel": 7,
+      "Category": "Worm",
+      "DateAdded": "2026-01-01T00:00:00",
+      "IsActive": true
+    },
+    {
+      "Id": "SIG006",
+      "Name": "ADWARE_POPUP_SCRIPT",
+      "Pattern": "ADWARE_POPUP_SCRIPT",
+      "Description": "Reklam yazılımı simülasyonu.",
+      "ThreatLevel": 3,
+      "Category": "Adware",
+      "DateAdded": "2026-01-01T00:00:00",
+      "IsActive": true
+    },
+    {
+      "Id": "SIG007",
+      "Name": "SPYWARE_TRACKER_SIM",
+      "Pattern": "SPYWARE_TRACKER_SIM",
+      "Description": "Casus yazılım simülasyonu.",
+      "ThreatLevel": 7,
+      "Category": "Spyware",
+      "DateAdded": "2026-01-01T00:00:00",
+      "IsActive": true
+    },
+    {
+      "Id": "SIG008",
+      "Name": "RANSOMWARE_DEMO",
+      "Pattern": "RANSOMWARE_DEMO_ENCRYPT",
+      "Description": "Fidye yazılımı simülasyonu (zararsız demo).",
+      "ThreatLevel": 9,
+      "Category": "Ransomware",
+      "DateAdded": "2026-01-01T00:00:00",
+      "IsActive": true
+    }
+  ]
+}

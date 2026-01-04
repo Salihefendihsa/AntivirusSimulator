@@ -1,0 +1,40 @@
+{
+    "LastUpdate": "2026-01-04T22:00:00",
+    "Hashes": [
+        {
+            "Hash": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+            "MalwareName": "EICAR-Test-File-Hash",
+            "Description": "EICAR standart antivirüs test dosyasının SHA-256 hash değeri. Bu hash ZARARSIZDIR.",
+            "ThreatLevel": 1,
+            "DateAdded": "2026-01-01T00:00:00"
+        },
+        {
+            "Hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "MalwareName": "Empty-File-Hash",
+            "Description": "Boş dosyanın SHA-256 hash değeri (test amaçlı).",
+            "ThreatLevel": 1,
+            "DateAdded": "2026-01-01T00:00:00"
+        },
+        {
+            "Hash": "a1b2c3d4e5f6789012345678901234567890123456789012345678901234abcd",
+            "MalwareName": "Test-Malware-Sample",
+            "Description": "Örnek test zararlı hash değeri.",
+            "ThreatLevel": 7,
+            "DateAdded": "2026-01-01T00:00:00"
+        },
+        {
+            "Hash": "deadbeef12345678deadbeef12345678deadbeef12345678deadbeef12345678",
+            "MalwareName": "Demo-Trojan-Hash",
+            "Description": "Demo Trojan hash değeri.",
+            "ThreatLevel": 8,
+            "DateAdded": "2026-01-01T00:00:00"
+        },
+        {
+            "Hash": "cafebabe87654321cafebabe87654321cafebabe87654321cafebabe87654321",
+            "MalwareName": "Demo-Worm-Hash",
+            "Description": "Demo Worm hash değeri.",
+            "ThreatLevel": 7,
+            "DateAdded": "2026-01-01T00:00:00"
+        }
+    ]
+}

@@ -1,0 +1,2 @@
+Bu dosya simüle edilmiş Trojan payload içeriyor: TROJAN_SIM_PAYLOAD
+Dikkat: Bu sadece eğitim amaçlıdır ve gerçek tehdit içermez.

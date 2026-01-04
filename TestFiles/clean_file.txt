@@ -1,0 +1,3 @@
+Bu dosya zararsız bir metin dosyasıdır.
+Antivirüs simülatörü bu dosyayı TEMİZ olarak işaretlemelidir.
+Hiçbir tehdit imzası içermez.
